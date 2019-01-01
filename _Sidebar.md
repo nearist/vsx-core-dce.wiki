@@ -12,6 +12,8 @@ Calculator Framework
 
 Stored Dataset memory map
 
+Parallel Bus interface
+
 # [Protocol information](https://github.com/nearist/vsx-core-dce/wiki/Protocol-information)
 
 [Packet Frame Overview](https://github.com/nearist/vsx-core-dce/wiki/Packet-Frame-Overview)
@@ -25,3 +27,5 @@ Stored Dataset memory map
 [Calculation start/stop/reset Commands](https://github.com/nearist/vsx-core-dce/wiki/Calculation-Start-Stop-Reset-Commands)
 
 [Query Vector Send Command](https://github.com/nearist/vsx-core-dce/wiki/Query-Vector-Send-Command)
+
+Common Usage Sequences
